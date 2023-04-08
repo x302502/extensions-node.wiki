@@ -29,4 +29,3 @@ import "extensionsjs/lib";
 ```typescript
 require("extensionsjs/lib");
 ```
-
